@@ -1,0 +1,12 @@
+menu "Eink Badge"
+
+    config BADGE_BT_MAC_OFFSET
+        int "蓝牙地址偏移 (调试用)"
+        range 0 255
+        default 0
+        help
+            非 0 时, 启动时把出厂蓝牙地址的最后一个字节加上这个数, 让同一块板子
+            在手机上显示成另一台设备, 用来测试多设备功能。只在运行时生效, 不改 eFuse,
+            重新烧录偏移为 0 的固件即恢复出厂地址。
+
+endmenu

@@ -1,0 +1,138 @@
+{
+  "badge" : {
+    "en" : {
+      "company" : "YAOCHI EV",
+      "department" : "Executive Office",
+      "name" : "Lu Xingzhou",
+      "number" : "0001",
+      "title" : "President & CEO"
+    },
+    "zh" : {
+      "company" : "曜驰电动 YAOCHI EV",
+      "department" : "总裁办公室",
+      "name" : "陆行舟",
+      "number" : "0001",
+      "title" : "总裁兼首席执行官"
+    }
+  },
+  "palette" : [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      253,
+      0
+    ],
+    [
+      197,
+      1,
+      0
+    ],
+    [
+      35,
+      106,
+      201
+    ],
+    [
+      29,
+      143,
+      80
+    ]
+  ],
+  "todo" : {
+    "en" : {
+      "count" : 7,
+      "done" : [
+        0,
+        1
+      ],
+      "items" : [
+        "08:00 Global ops meeting",
+        "09:30 Factory tour",
+        "11:00 Design review",
+        "13:30 Battery suppliers",
+        "15:00 Self-driving test",
+        "16:30 Earnings call",
+        "19:00 Launch rehearsal"
+      ],
+      "title" : "CEO Schedule",
+      "widths" : [
+        364,
+        264,
+        280,
+        327,
+        315,
+        266,
+        330
+      ]
+    },
+    "zh" : {
+      "count" : 7,
+      "done" : [
+        0,
+        1
+      ],
+      "items" : [
+        "08:00 全球运营晨会",
+        "09:30 巡视超级工厂",
+        "11:00 新车型设计评审",
+        "13:30 电池供应商会谈",
+        "15:00 自动驾驶路测",
+        "16:30 季度财报电话会",
+        "19:00 新车发布会彩排"
+      ],
+      "title" : "总裁日程",
+      "widths" : [
+        266,
+        265,
+        284,
+        287,
+        260,
+        288,
+        289
+      ]
+    }
+  },
+  "wallpapers" : [
+    {
+      "id" : 0,
+      "name" : "色块"
+    },
+    {
+      "id" : 1,
+      "name" : "日出"
+    },
+    {
+      "id" : 2,
+      "name" : "山峦"
+    },
+    {
+      "id" : 3,
+      "name" : "波点"
+    },
+    {
+      "id" : 4,
+      "name" : "斜纹"
+    },
+    {
+      "id" : 5,
+      "name" : "几何"
+    },
+    {
+      "id" : 6,
+      "name" : "渐变"
+    },
+    {
+      "id" : 7,
+      "name" : "极简"
+    }
+  ]
+}

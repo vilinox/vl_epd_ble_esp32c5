@@ -1,0 +1,31 @@
+{
+  "说明": "出厂演示内容的配置清单。name 是英文名，name_zh 是中文名；有 file_zh 的项英文、中文各一份，固件按语言装其中一份（默认英文）。改完运行 tools/make_defaults.py 生成 defaults.bin，再 idf.py flash。详见同目录 README.md",
+  "startup": { "module": "badge", "index": 0 },
+  "photo": [
+    { "name": "Seaside Sunset", "name_zh": "海边日落", "file": "photos/sunset.jpg" },
+    { "name": "Snowy Mountain", "name_zh": "雪山", "file": "photos/mountain.jpg" },
+    { "name": "Hot Air Balloons", "name_zh": "热气球", "file": "photos/balloons.jpg" }
+  ],
+  "wallpaper": [
+    { "name": "Blocks", "name_zh": "色块", "file": "frames/wallpaper_0.png" },
+    { "name": "Sunrise", "name_zh": "日出", "file": "frames/wallpaper_1.png" },
+    { "name": "Mountains", "name_zh": "山峦", "file": "frames/wallpaper_2.png" },
+    { "name": "Geometry", "name_zh": "几何", "file": "frames/wallpaper_5.png" }
+  ],
+  "badge": {
+    "name": "Lu Xingzhou / YAOCHI EV, President & CEO",
+    "name_zh": "陆行舟 / 曜驰电动 总裁兼首席执行官",
+    "file": "frames/badge_en.png",
+    "file_zh": "frames/badge_zh.png"
+  },
+  "todo": {
+    "name": "CEO Schedule",
+    "name_zh": "总裁日程",
+    "file": "frames/todo_en.png",
+    "file_zh": "frames/todo_zh.png",
+    "count": 7,
+    "done": [0, 1],
+    "widths": [364, 264, 280, 327, 315, 266, 330],
+    "widths_zh": [266, 265, 284, 287, 260, 288, 289]
+  }
+}
